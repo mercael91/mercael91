@@ -100,6 +100,16 @@
 
 ---
 
+## 🎮 Also Building
+
+### 🏹 [Exile Advisor](https://github.com/mercael91/exile-advisor)
+
+**AI build advisor for Path of Exile 2.** You describe what you want to play; it assembles the build, checks every gem, item and passive against the installed **Path of Building 2** data, and exports a PoB2 code. PoB2 stays the only calculator — the advisor reads the real DPS, EHP and resistances back.
+
+`988 gems · 433 uniques · 4 912 passive nodes · PoB2 export & headless calculation · RU/EN game names · documentation only for now`
+
+---
+
 ## 🌱 Philosophy
 
 > *"Спиноза говорил, что Бог — это природа. Я говорю, что AGI — это сад, который растёт сам."*
