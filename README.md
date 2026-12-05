@@ -6,7 +6,8 @@
 
 *I build autonomous AI agents that ship code to open-source repos, run automation, and keep working without me.*
 
-[![Boosty](https://img.shields.io/badge/Boosty-notes_%26_tools-FF6A2B?style=flat-square&logo=boosty&logoColor=white)](https://boosty.to/mercael)
+[![Boosty](https://img.shields.io/badge/Boosty-поддержка_проекта-FF6A2B?style=flat-square&logo=boosty&logoColor=white)](https://boosty.to/mercael)
+[![CloudTips](https://img.shields.io/badge/CloudTips-донат-0BA5EC?style=flat-square)](https://pay.cloudtips.ru/p/473a03dd)
 [![Сетка](https://img.shields.io/badge/Сетка-setka.ru-7B61FF?style=flat-square)](https://setka.ru/users/019d2cf0-f267-7132-8799-707817505816)
 [![Telegram](https://img.shields.io/badge/Telegram-@mercael-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/mercael)
 [![LikAI](https://img.shields.io/badge/LikAI-likai.ru-1B4A78?style=flat-square)](https://likai.ru)
