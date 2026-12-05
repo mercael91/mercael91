@@ -7,13 +7,15 @@
 *I build autonomous AI agents that ship code to open-source repos, run automation, and keep working without me.*
 
 <p>
-<a href="https://boosty.to/mercael"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_boosty.png" height="58" alt="Поддержать проект на Boosty" /></a>
-<a href="https://pay.cloudtips.ru/p/473a03dd"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_cloudtips.png" height="58" alt="Донат через CloudTips" /></a>
+<a href="https://boosty.to/mercael"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_boosty.png" height="64" alt="Поддержать проект на Boosty" /></a>
+<a href="https://pay.cloudtips.ru/p/473a03dd"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_cloudtips.png" height="64" alt="Донат через CloudTips" /></a>
 </p>
+
 <p>
-<a href="https://github.com/mercael91"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_github.png" height="54" alt="GitHub @mercael91" /></a>
-<a href="https://t.me/mercael"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_telegram.png" height="54" alt="Telegram @mercael" /></a>
-<a href="https://likai.ru"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_likai.png" height="54" alt="LikAI — likai.ru" /></a>
+<a href="https://github.com/mercael91"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_github.png" height="58" alt="GitHub @mercael91" /></a>
+<a href="https://t.me/mercael"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_telegram.png" height="58" alt="Telegram @mercael" /></a>
+<a href="https://likai.ru"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_likai.png" height="58" alt="LikAI — likai.ru" /></a>
+<a href="https://setka.ru/users/019d2cf0-f267-7132-8799-707817505816"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_setka.png" height="58" alt="Сетка — setka.ru" /></a>
 </p>
 
 </div>
