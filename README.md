@@ -86,7 +86,7 @@
 </td>
 </tr>
 <tr>
-<td colspan="2">
+<td width="50%" valign="top">
 
 ### 🏠 [Дом 6×6 с мансардой](https://github.com/mercael91/house-6x6-mansard)
 
@@ -95,9 +95,7 @@
 `6×6 м · R 5,2 при норме 3,13 · 3D offline · 72 панели · раскройная карта · сметы из кода · CC BY 4.0`
 
 </td>
-</tr>
-<tr>
-<td colspan="2">
+<td width="50%" valign="top">
 
 ### 🏹 [Exile Advisor](https://github.com/mercael91/exile-advisor)
 
