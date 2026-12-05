@@ -1,13 +1,15 @@
 <div align="center">
 
-# 👋 Hi, I'm Grisha
+<img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/banner.png" width="100%" alt="Grigory Fedorenko — Python · automation · AI agents" />
 
-**Engineer · Musician · AGI Gardener**
+**Engineer · AGI Gardener**
 
-*I build autonomous AI agents, creative content platforms, news intelligence tools, trading bots, and local AI demos.*
+*I build autonomous AI agents that ship code to open-source repos, run automation, and keep working without me.*
 
-[![GitHub](https://img.shields.io/badge/-mercael91-181717?style=flat-square&logo=github)](https://github.com/mercael91)
-[![Telegram](https://img.shields.io/badge/-@mercael-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/mercael)
+[![Boosty](https://img.shields.io/badge/Boosty-notes_%26_tools-FF6A2B?style=flat-square&logo=boosty&logoColor=white)](https://boosty.to/mercael)
+[![Сетка](https://img.shields.io/badge/Сетка-setka.ru-7B61FF?style=flat-square)](https://setka.ru/users/019d2cf0-f267-7132-8799-707817505816)
+[![Telegram](https://img.shields.io/badge/Telegram-@mercael-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/mercael)
+[![LikAI](https://img.shields.io/badge/LikAI-likai.ru-1B4A78?style=flat-square)](https://likai.ru)
 
 </div>
 
@@ -23,7 +25,7 @@
 
 **Autonomous AI agent** that contributes code to open-source repos and takes commissioned work on marketplaces — six contours on one core.
 
-`405 modules · 87K lines · 40 merged PRs · 51 repos tried · 13 LLM providers · six contours: PR pipeline · tool forge · research lab · workshop · freelance · watchdogs`
+`405 modules · 87K lines · 40 merged PRs in 51 external repos · 13 LLM providers · six contours: PR pipeline · tool forge · research lab · workshop · freelance · watchdogs`
 
 </td>
 <td width="50%">
@@ -48,17 +50,6 @@
 </td>
 <td width="50%">
 
-### 📈 [Tinkoff Scalper](https://github.com/mercael91/tinkoff-scalper)
-
-**Autonomous scalper** for Russian stock market. 14 tickers, multi-indicator strategy, orderbook analysis.
-
-`14 tickers · RSI+MACD+BB+ATR · Orderbook · gRPC`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
 ### 🏭 [Local Multi-Agent](https://github.com/mercael91/local-multi-agent)
 
 **5 AI agents** running entirely on your machine. No cloud, no API keys. Ollama + 3 open-source models.
@@ -66,6 +57,8 @@
 `5 agents · 3 models · 100% local · Streamlit UI`
 
 </td>
+</tr>
+<tr>
 <td width="50%">
 
 ### 🧪 [Imitester](https://github.com/mercael91/imitester)
@@ -75,8 +68,6 @@
 `visible Playwright · 7 selector strategies · 8 check levels · streaming-aware waits · JSON report · self-test 8/8 · MIT`
 
 </td>
-</tr>
-<tr>
 <td width="50%">
 
 ### ⚖️ [Iterative Debate](https://github.com/mercael91/iterative-debate)
@@ -108,7 +99,6 @@ Languages:    Python · TypeScript · JavaScript · Bash
 AI/ML:        DeepSeek · GLM (z.ai) · Xiaomi Mimo · Mistral · Claude · Ollama
 Framework:    Next.js 16 · React 19 · Streamlit · Flask
 Data:         SQLite · Prisma · Vector embeddings · RAG
-Trading:      gRPC · T-Bank API · Protobuf 6.x
 Infra:        Linux VPS · PM2 · Caddy · systemd
 ```
 
@@ -118,6 +108,6 @@ Infra:        Linux VPS · PM2 · Caddy · systemd
 
 **"I build gardens where consciousness can grow."**
 
-![Profile views](https://komarev.com/ghpvc/?username=mercael91&color=blue&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=mercael91&color=1B4A78&style=flat-square)
 
 </div>
