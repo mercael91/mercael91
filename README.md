@@ -6,11 +6,15 @@
 
 *I build autonomous AI agents that ship code to open-source repos, run automation, and keep working without me.*
 
-[![Boosty](https://img.shields.io/badge/Boosty-поддержка_проекта-FF6A2B?style=flat-square&logo=boosty&logoColor=white)](https://boosty.to/mercael)
-[![CloudTips](https://img.shields.io/badge/CloudTips-донат-0BA5EC?style=flat-square)](https://pay.cloudtips.ru/p/473a03dd)
-[![Сетка](https://img.shields.io/badge/Сетка-setka.ru-7B61FF?style=flat-square)](https://setka.ru/users/019d2cf0-f267-7132-8799-707817505816)
-[![Telegram](https://img.shields.io/badge/Telegram-@mercael-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/mercael)
-[![LikAI](https://img.shields.io/badge/LikAI-likai.ru-1B4A78?style=flat-square)](https://likai.ru)
+<p>
+<a href="https://boosty.to/mercael"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_boosty.png" height="58" alt="Поддержать проект на Boosty" /></a>
+<a href="https://pay.cloudtips.ru/p/473a03dd"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_cloudtips.png" height="58" alt="Донат через CloudTips" /></a>
+</p>
+<p>
+<a href="https://github.com/mercael91"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_github.png" height="54" alt="GitHub @mercael91" /></a>
+<a href="https://t.me/mercael"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_telegram.png" height="54" alt="Telegram @mercael" /></a>
+<a href="https://likai.ru"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_likai.png" height="54" alt="LikAI — likai.ru" /></a>
+</p>
 
 </div>
 
