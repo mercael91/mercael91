@@ -21,9 +21,9 @@
 
 ### 🧬 [AGI-Zarodysh](https://github.com/mercael91/embryo-agent)
 
-**Autonomous AI agent** that scans open-source repos, generates fixes, and submits PRs without human intervention.
+**Autonomous AI agent** that contributes code to open-source repos and takes commissioned work on marketplaces — six contours on one core.
 
-`405 modules · 87K lines · 120 test sets / 2,370 checks · 39 merged PRs · 51 repos tried · 13 LLM providers · self-directed`
+`405 modules · 87K lines · 40 merged PRs · 51 repos tried · 13 LLM providers · six contours: PR pipeline · tool forge · research lab · workshop · freelance · watchdogs`
 
 </td>
 <td width="50%">
