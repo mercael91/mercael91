@@ -107,6 +107,17 @@
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📈 [Tinkoff Scalper](https://github.com/mercael91/tinkoff-scalper)
+
+**Autonomous scalper** for the Russian stock market through the T-Bank (T-Invest) gRPC API: 14 tickers, multi-indicator strategy, orderbook analysis, adaptive SL/TP and a real-time Flask/SSE dashboard.
+
+`14 tickers · RSI+MACD+BB+ATR+EMA · orderbook imbalance · trailing SL/TP · gRPC · Protobuf 6.x · sandbox-tested`
+
+</td>
+</tr>
 </table>
 
 ---
