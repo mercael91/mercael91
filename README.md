@@ -7,8 +7,8 @@
 *I build autonomous AI agents that ship code to open-source repos, run automation, and keep working without me.*
 
 <p>
-<a href="https://boosty.to/mercael"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_boosty.png" height="64" alt="Поддержать проект на Boosty" /></a>
 <a href="https://pay.cloudtips.ru/p/473a03dd"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_cloudtips.png" height="64" alt="Донат через CloudTips" /></a>
+<a href="https://boosty.to/mercael"><img src="https://raw.githubusercontent.com/mercael91/mercael91/main/assets/badge_boosty.png" height="64" alt="Поддержать проект на Boosty" /></a>
 </p>
 
 <p>
@@ -33,6 +33,8 @@
 **Autonomous AI agent** that contributes code to open-source repos and takes commissioned work on marketplaces — seven contours on one core.
 
 `419 modules · 88K lines · 43 merged PRs in 50 external repos · 17 LLM providers · seven contours: PR pipeline · tool forge · research lab · workshop · freelance · Telegram · watchdogs`
+
+🤖 **Telegram bot:** [@Cobrat_ai](https://t.me/Cobrat_ai)
 
 </td>
 <td width="50%">
