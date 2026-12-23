@@ -28,7 +28,7 @@
 <tr>
 <td width="50%">
 
-### 🧬 [AGI-Zarodysh](https://github.com/mercael91/embryo-agent)
+### 🧬 [Cobrat](https://github.com/mercael91/cobrat-agent)
 
 **Autonomous AI agent** that contributes code to open-source repos and takes commissioned work on marketplaces — seven contours on one core.
 
